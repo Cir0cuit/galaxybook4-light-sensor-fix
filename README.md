@@ -7,6 +7,8 @@ Verified on the **Galaxy Book4 Ultra (960XGL)**. Other Galaxy Book4 models may
 have the same sensor behaviour, but none have been tested — see
 [Other models](#other-models).
 
+Project page: https://cir0cuit.dev/galaxybook4-linux
+
 ## The problem
 
 On Linux the light sensor of this laptop reports values roughly ten times lower
