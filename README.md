@@ -1,5 +1,11 @@
 # Galaxy Book4 light sensor fix
 
+<p align="center"><img src="docs/hero.webp" alt="Galaxy Book4 Ultra on Linux: four speakers, hi-res headphones, automatic brightness and battery detection" width="720"></p>
+
+[![Samsung Galaxy Book4 Ultra, model 960XGL](https://img.shields.io/badge/Galaxy%20Book4%20Ultra-960XGL-1428a0?logo=samsung&logoColor=white)](#requirements)
+[![Linux kernel 6.11 or later](https://img.shields.io/badge/Linux%20kernel-6.11%2B-f5a800?logo=linux&logoColor=white)](#requirements)
+[![License: GPL-2.0](https://img.shields.io/badge/license-GPL--2.0-blue)](LICENSE)
+
 Makes automatic screen brightness usable on the Samsung Galaxy Book4 Ultra
 under Linux, by correcting the scale of its ambient light sensor.
 
