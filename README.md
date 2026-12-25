@@ -1,9 +1,11 @@
 # Galaxy Book4 light sensor fix
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.webp">
-  <img src="docs/hero-light.webp" alt="galaxybook4-light-sensor-fix: automatic screen brightness on the Galaxy Book4 Ultra under Linux, by correcting the ambient light sensor" width="100%">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.webp">
+    <img src="docs/hero-light.webp" alt="galaxybook4-light-sensor-fix: automatic screen brightness on the Galaxy Book4 Ultra under Linux, by correcting the ambient light sensor" width="100%">
+  </picture>
+</p>
 
 [![Samsung Galaxy Book4 Ultra, model 960XGL](https://img.shields.io/badge/Galaxy%20Book4%20Ultra-960XGL-1428a0?logo=samsung&logoColor=white)](#requirements)
 [![Linux kernel 6.11 or later](https://img.shields.io/badge/Linux%20kernel-6.11%2B-f5a800?logo=linux&logoColor=white)](#requirements)
